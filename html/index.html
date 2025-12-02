@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Меню одежды</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div id="menu-container" class="menu-container hidden">
+        <div class="menu-wrapper">
+            <!-- Заголовок -->
+            <div class="menu-header">
+                <h1>Меню одежды</h1>
+                <button class="close-btn" id="close-btn">✕</button>
+            </div>
+
+            <!-- Экран категорий -->
+            <div id="categories-screen" class="screen active">
+                <div class="screen-header">
+                    <h2>Выберите категорию</h2>
+                    <div class="gender-toggle">
+                        <span>Пол:</span>
+                        <button id="gender-btn" class="gender-btn">Мужской</button>
+                    </div>
+                </div>
+                <div class="search-box">
+                    <input type="text" id="category-search" placeholder="Поиск категории...">
+                </div>
+                <div class="items-list" id="categories-list">
+                    <!-- Категории будут добавлены через JS -->
+                </div>
+            </div>
+
+            <!-- Экран предметов -->
+            <div id="items-screen" class="screen">
+                <div class="screen-header">
+                    <button class="back-btn" id="back-btn">← Назад</button>
+                    <h2 id="category-title">Предметы</h2>
+                </div>
+                <div class="search-box">
+                    <input type="text" id="item-search" placeholder="Поиск предмета...">
+                </div>
+                <div class="items-list" id="items-list">
+                    <!-- Предметы будут добавлены через JS -->
+                </div>
+            </div>
+
+            <!-- Индикатор загрузки -->
+            <div id="loading" class="loading hidden">
+                <div class="spinner"></div>
+                <p>Загрузка...</p>
+            </div>
+
+            <!-- Модальное окно с параметрами -->
+            <div id="params-modal" class="modal hidden">
+                <div class="modal-content">
+                    <div class="modal-header">
+                        <h2>Параметры применения</h2>
+                        <button class="close-btn" id="close-modal-btn">✕</button>
+                    </div>
+                    <div class="modal-body" id="params-content">
+                        <!-- Параметры будут добавлены через JS -->
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
