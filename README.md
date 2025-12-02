@@ -1,6 +1,5 @@
 # metaped_assets_map
-At the moment this is a fairly raw dump of the metaped assets, more context on their use is provided by t3chman here:
-https://forum.cfx.re/t/ped-modification-and-metadata-overview-outfits-assets-expressions-shop-items-overlays-etc/5124046
+Спасибо за информацию: https://github.com/daggre/metaped_assets_map
 
 
 # Скрипт для тестирования одежды RedM
